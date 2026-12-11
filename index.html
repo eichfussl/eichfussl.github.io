@@ -42,8 +42,18 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('site-theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="bg-[#FAFBF9] text-[#0F172A] antialiased selection:bg-[#0F766E]/15 selection:text-[#0F766E]">
+  <body class="bg-[#FAFBF9] text-[#0F172A] antialiased selection:bg-[#0F766E]/15 selection:text-[#0F766E] dark:bg-[#090F1A] dark:text-slate-100 dark:selection:bg-emerald-400/20 dark:selection:text-emerald-300">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

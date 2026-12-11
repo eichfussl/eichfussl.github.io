@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
@@ -14,6 +15,11 @@
     color: #0f172a;
   }
 
+  html.dark {
+    background-color: #090f1a;
+    color: #f1f5f9;
+  }
+
   h1,
   h2,
   h3,
@@ -25,6 +31,10 @@
 .bg-topo-grid {
   background-image: radial-gradient(rgba(15, 118, 110, 0.14) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+.dark .bg-topo-grid {
+  background-image: radial-gradient(rgba(52, 211, 153, 0.14) 1px, transparent 1px);
 }
 
 /* Leaflet editorial integration */
@@ -55,4 +65,13 @@
   font-size: 10px !important;
   background: rgba(255, 255, 255, 0.78) !important;
   backdrop-filter: blur(4px);
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(15, 23, 42, 0.85) !important;
+  color: #94a3b8 !important;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #34d399;
 }

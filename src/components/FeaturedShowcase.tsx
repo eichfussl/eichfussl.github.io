@@ -152,27 +152,27 @@ export function FeaturedShowcase() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[#0F766E]">
+            <div className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-[#0F766E] dark:text-emerald-400">
               <Satellite className="h-3.5 w-3.5" />
               <span>{showcase.eyebrow}</span>
             </div>
-            <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
               {showcase.title}
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-600">
+            <p className="mt-3 text-base leading-relaxed text-slate-600 dark:text-slate-300">
               {showcase.subtitle}
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span className="w-full font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 lg:w-auto lg:pr-1">
+            <span className="w-full font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 lg:w-auto lg:pr-1 dark:text-slate-400">
               {showcase.codeLinksLabel}
             </span>
             <a
               href="https://github.com/eichfussl/nampula-cropland-mapping"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-2xs transition-colors hover:border-[#0F766E] hover:text-[#0F766E]"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-2xs transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
             >
               <Github className="h-3.5 w-3.5" />
               <span>nampula-cropland-mapping</span>
@@ -183,16 +183,16 @@ export function FeaturedShowcase() {
 
         <div className="mt-10 grid gap-6 lg:grid-cols-12">
           {/* Interactive Leaflet Satellite Map */}
-          <div className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:col-span-7">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50/80 px-4 py-3">
-              <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5">
+          <div className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:col-span-7 dark:border-slate-800 dark:bg-slate-900/80">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50/80 px-4 py-3 dark:border-slate-800 dark:bg-slate-950/60">
+              <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 dark:border-slate-700 dark:bg-slate-900">
                 <button
                   type="button"
                   onClick={() => setBasemap('satellite')}
                   className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
                     basemap === 'satellite'
-                      ? 'bg-[#0F172A] text-white'
-                      : 'text-slate-600 hover:text-slate-900'
+                      ? 'bg-[#0F172A] text-white dark:bg-emerald-500 dark:text-slate-950'
+                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
                   }`}
                 >
                   <Satellite className="h-3.5 w-3.5" />
@@ -203,8 +203,8 @@ export function FeaturedShowcase() {
                   onClick={() => setBasemap('light')}
                   className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
                     basemap === 'light'
-                      ? 'bg-[#0F172A] text-white'
-                      : 'text-slate-600 hover:text-slate-900'
+                      ? 'bg-[#0F172A] text-white dark:bg-emerald-500 dark:text-slate-950'
+                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
                   }`}
                 >
                   <MapIcon className="h-3.5 w-3.5" />
@@ -218,8 +218,8 @@ export function FeaturedShowcase() {
                   onClick={() => setShowExtent((prev) => !prev)}
                   className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
                     showExtent
-                      ? 'border-sky-400/60 bg-sky-50 text-sky-900'
-                      : 'border-slate-200 bg-white text-slate-500'
+                      ? 'border-sky-400/60 bg-sky-50 text-sky-900 dark:border-sky-400/40 dark:bg-sky-500/15 dark:text-sky-300'
+                      : 'border-slate-200 bg-white text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400'
                   }`}
                 >
                   <span className="h-2 w-2 rounded-full bg-sky-500" />
@@ -230,8 +230,8 @@ export function FeaturedShowcase() {
                   onClick={() => setShowAois((prev) => !prev)}
                   className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
                     showAois
-                      ? 'border-emerald-400/60 bg-emerald-50 text-emerald-900'
-                      : 'border-slate-200 bg-white text-slate-500'
+                      ? 'border-emerald-400/60 bg-emerald-50 text-emerald-900 dark:border-emerald-400/40 dark:bg-emerald-500/15 dark:text-emerald-300'
+                      : 'border-slate-200 bg-white text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400'
                   }`}
                 >
                   <span className="h-2 w-2 rounded-full bg-emerald-500" />
@@ -244,10 +244,10 @@ export function FeaturedShowcase() {
               <div ref={mapContainerRef} className="h-full w-full" />
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-slate-50/70 px-4 py-2.5 text-xs text-slate-600">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-slate-50/70 px-4 py-2.5 text-xs text-slate-600 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-400">
               <div className="flex flex-wrap items-center gap-4">
-                <span className="inline-flex items-center gap-1.5 font-medium text-slate-700">
-                  <Layers className="h-3.5 w-3.5 text-[#0F766E]" />
+                <span className="inline-flex items-center gap-1.5 font-medium text-slate-700 dark:text-slate-200">
+                  <Layers className="h-3.5 w-3.5 text-[#0F766E] dark:text-emerald-400" />
                   {showcase.legendTitle}:
                 </span>
                 <span className="inline-flex items-center gap-1.5">
@@ -259,13 +259,15 @@ export function FeaturedShowcase() {
                   {showcase.legendAois}
                 </span>
               </div>
-              <span className="font-mono text-[11px] text-slate-500">15.12°S, 39.27°E</span>
+              <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400">
+                15.12°S, 39.27°E
+              </span>
             </div>
           </div>
 
           {/* Companion Results & Methodology Panel */}
-          <div className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:col-span-5">
-            <div className="grid grid-cols-3 border-b border-slate-200 bg-slate-50/80 p-1.5">
+          <div className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:col-span-5 dark:border-slate-800 dark:bg-slate-900/80">
+            <div className="grid grid-cols-3 border-b border-slate-200 bg-slate-50/80 p-1.5 dark:border-slate-800 dark:bg-slate-950/60">
               {(
                 [
                   ['signal', showcase.tabs.signal],
@@ -279,8 +281,8 @@ export function FeaturedShowcase() {
                   onClick={() => setActiveTab(key)}
                   className={`rounded-lg px-2 py-2 text-xs font-semibold transition-colors ${
                     activeTab === key
-                      ? 'bg-white text-[#0F172A] shadow-2xs'
-                      : 'text-slate-600 hover:text-slate-900'
+                      ? 'bg-white text-[#0F172A] shadow-2xs dark:bg-slate-800 dark:text-white'
+                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white'
                   }`}
                 >
                   {label}
@@ -291,12 +293,12 @@ export function FeaturedShowcase() {
             <div className="flex flex-1 flex-col justify-between p-5">
               {activeTab === 'signal' && (
                 <div>
-                  <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/60 bg-amber-50 px-2.5 py-1 font-mono text-[11px] font-medium text-amber-900">
-                    <Sparkles className="h-3 w-3 text-[#C26D3A]" />
+                  <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/60 bg-amber-50 px-2.5 py-1 font-mono text-[11px] font-medium text-amber-900 dark:border-amber-400/30 dark:bg-amber-400/10 dark:text-amber-300">
+                    <Sparkles className="h-3 w-3 text-[#C26D3A] dark:text-amber-400" />
                     <span>{showcase.schematicBadge}</span>
                   </div>
 
-                  <h3 className="mt-3 font-display text-base font-bold text-slate-900">
+                  <h3 className="mt-3 font-display text-base font-bold text-slate-900 dark:text-white">
                     {showcase.signalTitle}
                   </h3>
 
@@ -382,7 +384,7 @@ export function FeaturedShowcase() {
                     </div>
                   </div>
 
-                  <p className="mt-3 text-xs leading-relaxed text-slate-600">
+                  <p className="mt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                     {showcase.signalCaption}
                   </p>
                 </div>
@@ -393,17 +395,17 @@ export function FeaturedShowcase() {
                   {showcase.pipelineSteps.map((item) => (
                     <div
                       key={item.step}
-                      className="rounded-xl border border-slate-200/90 bg-slate-50/70 p-3.5"
+                      className="rounded-xl border border-slate-200/90 bg-slate-50/70 p-3.5 dark:border-slate-700/80 dark:bg-slate-800/50"
                     >
                       <div className="flex items-center gap-2.5">
-                        <span className="rounded-md bg-[#0F172A] px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-400">
+                        <span className="rounded-md bg-[#0F172A] px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-400 dark:bg-slate-950">
                           {item.step}
                         </span>
-                        <h4 className="font-display text-sm font-bold text-slate-900">
+                        <h4 className="font-display text-sm font-bold text-slate-900 dark:text-white">
                           {item.title}
                         </h4>
                       </div>
-                      <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                      <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                         {item.detail}
                       </p>
                     </div>
@@ -416,24 +418,26 @@ export function FeaturedShowcase() {
                   {showcase.outputsList.map((out) => (
                     <div
                       key={out.title}
-                      className="rounded-xl border border-slate-200/90 bg-slate-50/70 p-3.5"
+                      className="rounded-xl border border-slate-200/90 bg-slate-50/70 p-3.5 dark:border-slate-700/80 dark:bg-slate-800/50"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-[#0F766E]/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-[#0F766E]">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-[#0F766E]/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-[#0F766E] dark:bg-emerald-400/15 dark:text-emerald-300">
                           <Award className="h-3 w-3" />
                           {out.badge}
                         </span>
                       </div>
-                      <h4 className="mt-2 font-display text-sm font-bold text-slate-900">
+                      <h4 className="mt-2 font-display text-sm font-bold text-slate-900 dark:text-white">
                         {out.title}
                       </h4>
-                      <p className="mt-1 text-xs leading-relaxed text-slate-600">{out.detail}</p>
+                      <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                        {out.detail}
+                      </p>
                     </div>
                   ))}
                 </div>
               )}
 
-              <p className="mt-4 border-t border-slate-100 pt-3 font-mono text-[11px] leading-relaxed text-slate-500">
+              <p className="mt-4 border-t border-slate-100 pt-3 font-mono text-[11px] leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
                 {showcase.schematicNote}
               </p>
             </div>

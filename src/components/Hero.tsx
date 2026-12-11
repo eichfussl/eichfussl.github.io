@@ -19,47 +19,47 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-slate-200/80 bg-topo-grid pt-14 pb-16 sm:pt-20 sm:pb-24"
+      className="relative overflow-hidden border-b border-slate-200/80 bg-topo-grid pt-14 pb-16 sm:pt-20 sm:pb-24 dark:border-slate-800/80"
     >
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FAFBF9]/60 via-[#FAFBF9]/85 to-[#FAFBF9]" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#FAFBF9]/60 via-[#FAFBF9]/85 to-[#FAFBF9] dark:from-[#090F1A]/70 dark:via-[#090F1A]/90 dark:to-[#090F1A]" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
         {/* Left Column */}
         <div className="lg:col-span-7">
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#0F766E]/25 bg-[#0F766E]/8 px-3.5 py-1.5 font-mono text-xs font-medium text-[#0F766E]">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#0F766E]/25 bg-[#0F766E]/8 px-3.5 py-1.5 font-mono text-xs font-medium text-[#0F766E] dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300">
               <MapPin className="h-3.5 w-3.5" />
               <span>{hero.eyebrow}</span>
             </div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-800">
-              <span className="h-2 w-2 rounded-full bg-emerald-500" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 font-mono text-xs font-medium text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-500/15 dark:text-emerald-300">
+              <span className="h-2 w-2 rounded-full bg-emerald-500 dark:bg-emerald-400" />
               <span>{hero.availability}</span>
             </div>
           </div>
 
-          <h1 className="mt-5 font-display text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
+          <h1 className="mt-5 font-display text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-white">
             {hero.name}
           </h1>
 
-          <p className="mt-3 font-display text-lg font-semibold text-[#0F766E] sm:text-xl">
+          <p className="mt-3 font-display text-lg font-semibold text-[#0F766E] sm:text-xl dark:text-emerald-400">
             {hero.role}
           </p>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300">
             {hero.summary}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href="#showcase"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#0F172A] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#0F766E]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#0F172A] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#0F766E] dark:bg-emerald-500 dark:text-slate-950 dark:hover:bg-emerald-400"
             >
-              <Satellite className="h-4 w-4 text-emerald-400" />
+              <Satellite className="h-4 w-4 text-emerald-400 dark:text-slate-950" />
               <span>{hero.ctaShowcase}</span>
             </a>
             <a
               href="#projects"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 shadow-2xs transition-colors hover:border-[#0F766E] hover:text-[#0F766E]"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 shadow-2xs transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
             >
               <span>{hero.ctaProjects}</span>
               <ArrowDownRight className="h-4 w-4" />
@@ -68,7 +68,7 @@ export function Hero() {
               href={SITE_META.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-slate-300 hover:text-slate-950"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-slate-300 hover:text-slate-950 dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-slate-500 dark:hover:text-white"
             >
               <Github className="h-4 w-4" />
               <span>{hero.ctaGithub}</span>
@@ -78,7 +78,7 @@ export function Hero() {
                 href={SITE_META.cvPdfUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-[#0F766E] hover:text-[#0F766E]"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/80 px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-emerald-400 dark:hover:text-emerald-400"
               >
                 <FileDown className="h-4 w-4" />
                 <span>{hero.downloadCv}</span>
@@ -92,9 +92,9 @@ export function Hero() {
               href={SITE_META.orcidUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#A6CE39] hover:text-slate-950"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#A6CE39] hover:text-slate-950 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#A6CE39] dark:hover:text-white"
             >
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#A6CE39] text-[9px] font-bold text-white">
+              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#A6CE39] text-[9px] font-bold text-white dark:text-slate-950">
                 iD
               </span>
               <span>ORCID: {SITE_META.orcidId}</span>
@@ -104,9 +104,9 @@ export function Hero() {
               href={SITE_META.researchGateUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#00CCBB] hover:text-slate-950"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#00CCBB] hover:text-slate-950 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#00CCBB] dark:hover:text-white"
             >
-              <BookOpen className="h-3.5 w-3.5 text-[#00A396]" />
+              <BookOpen className="h-3.5 w-3.5 text-[#00A396] dark:text-[#00CCBB]" />
               <span>ResearchGate</span>
               <ExternalLink className="h-3 w-3 text-slate-400" />
             </a>
@@ -115,7 +115,7 @@ export function Hero() {
                 href={SITE_META.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#0A66C2] hover:text-slate-950"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-[#0A66C2] hover:text-slate-950 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-sky-400 dark:hover:text-white"
               >
                 <span>LinkedIn</span>
                 <ExternalLink className="h-3 w-3 text-slate-400" />
@@ -124,11 +124,11 @@ export function Hero() {
           </div>
 
           {/* Stats strip */}
-          <dl className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-slate-200/90 pt-6">
+          <dl className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-slate-200/90 pt-6 dark:border-slate-800">
             {hero.stats.map((stat) => (
               <div key={stat.label}>
-                <dt className="font-mono text-xs text-slate-500">{stat.label}</dt>
-                <dd className="mt-1 font-display text-lg font-bold text-slate-900 sm:text-xl">
+                <dt className="font-mono text-xs text-slate-500 dark:text-slate-400">{stat.label}</dt>
+                <dd className="mt-1 font-display text-lg font-bold text-slate-900 sm:text-xl dark:text-white">
                   {stat.value}
                 </dd>
               </div>

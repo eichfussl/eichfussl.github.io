@@ -7,7 +7,10 @@ export function ContactFooter() {
   const { contact } = CONTENT[lang];
 
   return (
-    <footer id="contact" className="border-t border-slate-800 bg-[#0B1320] text-slate-200">
+    <footer
+      id="contact"
+      className="border-t border-slate-800 bg-[#0B1320] text-slate-200 dark:bg-[#060A12]"
+    >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">

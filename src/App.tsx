@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { LanguageProvider } from './context/LanguageContext';
+import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { FeaturedShowcase } from './components/FeaturedShowcase';
@@ -21,7 +22,7 @@ function PortfolioContent() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAFBF9] text-[#0F172A]">
+    <div className="min-h-screen bg-[#FAFBF9] text-[#0F172A] transition-colors duration-200 dark:bg-[#090F1A] dark:text-slate-100">
       <Navbar />
       <main>
         <Hero />
@@ -41,9 +42,11 @@ function PortfolioContent() {
 
 export function App() {
   return (
-    <LanguageProvider>
-      <PortfolioContent />
-    </LanguageProvider>
+    <ThemeProvider>
+      <LanguageProvider>
+        <PortfolioContent />
+      </LanguageProvider>
+    </ThemeProvider>
   );
 }
 
