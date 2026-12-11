@@ -11,8 +11,10 @@ const CATEGORY_COLORS: Record<StudySiteCategory, string> = {
   conference: '#C26D3A',
 };
 
-const CARTO_VOYAGER_URL =
-  'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
+const ESRI_GRAY_BASE_URL =
+  'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+const ESRI_GRAY_REF_URL =
+  'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
 
 export function StudySitesMap({
   onJumpToProject,
@@ -40,9 +42,13 @@ export function StudySitesMap({
       scrollWheelZoom: false,
     });
 
-    L.tileLayer(CARTO_VOYAGER_URL, {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
-      maxZoom: 18,
+    L.tileLayer(ESRI_GRAY_BASE_URL, {
+      attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ',
+      maxZoom: 16,
+    }).addTo(map);
+
+    L.tileLayer(ESRI_GRAY_REF_URL, {
+      maxZoom: 16,
     }).addTo(map);
 
     mapRef.current = map;

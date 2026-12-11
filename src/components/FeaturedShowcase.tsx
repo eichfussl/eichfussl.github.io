@@ -14,8 +14,8 @@ type ResultTab = 'signal' | 'pipeline' | 'outputs';
 
 const ESRI_SATELLITE_URL =
   'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
-const CARTO_LIGHT_URL =
-  'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+const ESRI_TOPO_URL =
+  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}';
 
 export function FeaturedShowcase() {
   const { lang } = useLanguage();
@@ -49,8 +49,9 @@ export function FeaturedShowcase() {
       maxZoom: 18,
     });
 
-    const lightLayer = L.tileLayer(CARTO_LIGHT_URL, {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
+    const lightLayer = L.tileLayer(ESRI_TOPO_URL, {
+      attribution:
+        'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ, USGS, FAO, NPS, GIS User Community',
       maxZoom: 19,
     });
 
